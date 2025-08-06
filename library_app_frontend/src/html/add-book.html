@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add a Book </title>
+</head>
+<body>
+    <h1> Add  a Book</h1>
+
+    <form>
+        <table>
+            <tr>
+                <td><label for="title">Title</label></td>
+                <td><input type="text" id="title" name="title`" required></td>   
+            </tr>
+            <tr>
+                <td><label for="author">Author(s)</label></td>
+                <td><input type="text" id="author" name="author" required></td>   
+            </tr>
+            <tr>
+                <td><label for="isbn">ISBN</label></td>
+                <td><input type="text" id="isbn" name="isbn" required></td>   
+            </tr>
+            <tr>
+                <td><label for="publisher">Publisher</label></td>
+                <td><input type="text" id="publisher" name="publisher" required></td>   
+            </tr>
+            <tr>
+                <td><label for="yearPublished">Year of Publication</label></td>
+                <td><input type="Number" id="yearPublished" name="yearPublished"></td>   
+            </tr>
+            <tr>
+                <td><label for="placePublished">Place of Publication</label></td>
+                <td><input type="text" id="placePublished" name="placePublished"></td>   
+            </tr>
+            <tr>
+                <td><label for="noOfAvailableCopies">No of Available Copies</label></td>
+                <td><input type="text" id="noOfAvailableCopies" name="noOfAvailableCopies" required></td>   
+            </tr>
+            <tr>
+                <td><label for="barcodeNumber">Barcode</label></td>
+                <td><input type="text" id="barcodeNumber" name="barcodeNumber"></td>
+            </tr>      
+            <tr>
+                <td><!--Empty cell for alignment--></td>
+                <td><input type="submit" value="Add Book"></td>   
+            </tr>
+        </table>
+    </form>
+
+    <!--list members from the database: card_number, first_name, last_name-->
+
+    <br><br>
+    <a href="home.html">Back Home</a>
+    <a href="javascript:history.back()">Back to previous page</a>
+    <script src="../assets/scripts/addBook.js"></script>
+</body>
+</html>
